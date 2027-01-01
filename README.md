@@ -20,6 +20,17 @@ The system allows users to manage faculty, courses, classrooms and time slots, a
 - Persistent data storage using binary file handling.
 - Menu-driven command-line interface.
 
+## Application Screenshots
+
+### Main Menu
+![Main Menu](main_menu.png)
+
+### Generated Timetable
+![Generated Timetable](generated_timetable.png)
+
+### Scheduling Algorithm Comparison
+![Algorithm Comparison](algorithm_comparison.png)
+
 ## Algorithms Used
 
 | Algorithm | Application |
