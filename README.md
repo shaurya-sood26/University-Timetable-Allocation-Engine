@@ -121,7 +121,7 @@ The application automatically saves data in a locally generated `data.bin` file.
 
 **Shaurya Sood**
 
-B.Tech Computer Science and Engineering (AI/ML)  
+B.Tech Computer Science and Engineering 
 UPES, Dehradun
 
 - GitHub: https://github.com/shaurya-sood26
